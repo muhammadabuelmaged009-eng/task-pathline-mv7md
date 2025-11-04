@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Dream Job: Police Officer</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+    <header>
+        <h1 class="title" id="mainTitle">My Dream Job: Police Officer</h1>
+    </header>
+
+    <section>
+        <img src="police.png" alt="Cartoon police officer" class="police-img" id="policeImg">
+
+        <h2>Why I Want to Be a Police Officer?</h2>
+        <p>I want to be a police officer because I love helping people and keeping everyone safe. Police officers are brave heroes who protect our community.</p>
+
+        <h2>What Police Officers Do?</h2>
+        <ul>
+            <li>Keep people and places safe</li>
+            <li>Help in emergencies</li>
+            <li>Catch bad guys</li>
+            <li>Teach people to follow the rules</li>
+        </ul>
+
+        <h2>Important Qualities</h2>
+        <p>Police officers need to be brave, kind, fair, and strong. They work hard every day to make the world a better place!</p>
+
+        <button id="funButton">🎉 Gift </button>
+        <p id="message" class="hidden"></p>
+        <script>
+  const button = document.getElementById("funButton");
+  const message = document.getElementById("message");
+  const emojis = ["👮‍♂️", "🚓", "🚨", "🧢", "👮‍♀️"];
+
+  button.addEventListener("click", () => {
+    for (let i = 0; i < 15; i++) {
+      const emoji = document.createElement("span");
+      emoji.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+      emoji.style.position = "absolute";
+      emoji.style.fontSize = "40px";
+      emoji.style.left = Math.random() * (window.innerWidth - 50) + "px";
+      emoji.style.top = Math.random() * (window.innerHeight - 50) + "px";
+      emoji.style.transition = "transform 2s ease-out, opacity 2s ease-out";
+      document.body.appendChild(emoji);
+
+      // اجعل الإيموجي يطفو للأعلى تدريجيًا
+      setTimeout(() => {
+        emoji.style.transform = "translateY(-200px)";
+        emoji.style.opacity = "0";
+      }, 50);
+
+      // إزالة العنصر بعد انتهاء الحركة
+      setTimeout(() => emoji.remove(), 2050);
+    }
+
+    // عرض الرسالة الكبيرة
+    message.textContent = "Thanks to use my website ❤️";
+    message.style.display = "block";
+  });
+</script>
+
+    </section>
+
+    <footer>
+        <p>Made by [Muhammad Abuelmaged] 🚔</p>
+    </footer>
+
+    <audio id="sirenSound" src="https://www.soundjay.com/transportation/sounds/police-siren-01.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>

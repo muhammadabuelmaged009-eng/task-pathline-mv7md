@@ -1,0 +1,112 @@
+body {
+    font-family: 'Baloo 2', cursive;
+    background-color: #e3f2fd;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+
+
+header {
+    background-color: #1976d2;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.title {
+    font-size: 2.2em;
+    animation: fadeIn 2s ease-in-out;
+    cursor: pointer;
+}
+
+
+section {
+    background: white;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+h2 {
+    color: #1976d2;
+    transition: transform 0.3s, color 0.3s;
+}
+
+h2:hover {
+    color: #0d47a1;
+    transform: scale(1.1);
+}
+
+p {
+    font-size: 1.1em;
+    line-height: 1.6;
+}
+
+ul {
+    list-style-type: "🚓 ";
+    padding-left: 20px;
+    text-align: left;
+}
+
+
+.police-img {
+    width: 40%;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    transition: transform 0.3s ease-in-out;
+    cursor: pointer;
+}
+
+.police-img:hover {
+    transform: rotate(-3deg) scale(1.05);
+    animation: shake 0.3s;
+}
+
+
+button {
+    background-color: #1976d2;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background-color: #0d47a1;
+    transform: scale(1.05);
+}
+
+/* ===== MESSAGE ===== */
+.hidden {
+    display: none;
+}
+
+footer {
+    background-color: #1976d2;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    font-size: 1em;
+}
+
+/* ===== ANIMATIONS ===== */
+@keyframes fadeIn {
+    0% { opacity: 0; transform: translateY(-20px); }
+    100% { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes shake {
+    0% { transform: rotate(0deg); }
+    25% { transform: rotate(2deg); }
+    50% { transform: rotate(-2deg); }
+    75% { transform: rotate(2deg); }
+    100% { transform: rotate(0deg); }
+}
